@@ -1,6 +1,6 @@
-# 👋 ¡Hola! Soy Rafael López - Refex
+# Rafael López - Refex
 
-### 💻 Ingeniero de Software | Arquitecto de Sistemas | Especialista en Datos | Aprendiendo para ser un AI Engineer
+### Ingeniero de Software | Arquitecto de Sistemas | Especialista en Datos | Aprendiendo para ser un AI Engineer
 
 ---
 
